@@ -27,6 +27,11 @@
     "cli",
     "service"
   ],
+  "ui": {
+    "surfaces": [
+      "/talk"
+    ]
+  },
   "state": {
     "ownership": "module",
     "location": "user-home"
